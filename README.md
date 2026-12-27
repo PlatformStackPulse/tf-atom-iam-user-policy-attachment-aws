@@ -81,7 +81,7 @@ See [TEMPLATE_GUIDE.md](TEMPLATE_GUIDE.md) for detailed instructions.
 
 ```hcl
 module "user_policy_attachment" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-iam-user-policy-attachment-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-iam-user-policy-attachment-aws.git?ref=v1.0.1"
 
   # tf-label naming context
   namespace = "eg"
